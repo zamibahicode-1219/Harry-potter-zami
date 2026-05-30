@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARRY POTTER</title>
+</head>
+<body>
+    <style>
+        body{
+    background: linear-gradient(to top left ,orange,yellow,pink,skyblue);   
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    display: block;
+        }
+         
+            
+        
+        .second{
+            background-color: black;
+            backdrop-filter: blur( 20px);
+            height: 500px;
+            width: 100%;
+            border: 1px solid gray;
+            border-radius: 8px;
+            margin-top: 4%;
+            margin-left: 1px;
+        }
+        .logo{
+            margin-left: 45%;
+            height: 100px;
+            width: 30%;
+            animation: logoanime;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+
+            
+        }
+        p{
+            color: white;
+            font-size: 30px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        ol{
+            color: white;
+            font-size: 30px;
+            font-family: Georgia, 'Times New Roman', Times, serif; 
+        
+        }
+        .scrole{
+            overflow: auto;
+            display: flex;
+        }
+        .scrole ::-webkit-scrollbar{
+            display: none;
+        }
+        .group{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1em;
+            animation: scrole 7s infinite linear;
+            padding-right: 1em;
+            }
+        
+
+        @keyframes scrole{
+            from{translate: 0;}
+            to{translate: -100%;}
+        
+        }
+        .img{
+            flex: 0 0 5em;
+            padding: 1em;
+        }
+        
+    </style>
+    <div class="first">
+       <div class="logo"><img style="border-radius: 50%;"src="data:image/jpeg;base64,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"alt="harry potter"></div>
+    </div>
+    <div class="second">
+        <p>Ah harry potter.The prefction made by jk rowling .one of the best fiction till this day .the story ,the character design,the story telling make it beloved by fans all over the entier world and making it the one of the best not the best selling novel. it has 7 official books excluding cursed child(God that book was trash)this are:-</p>
+        <ol>
+            <li>Harry Potter and the philosherHarry Potter and the Sorcerer's Stone (or Philosopher's Stone outside the US)</li>
+            <li>Harry Potter and the Chamber of Secrets</li>
+            <li>Harry Potter and the Prisoner of Azkaban</li>
+            <li>Harry Potter and the Goblet of Fire</li>
+            <li>Harry Potter and the Order of the Phoenix</li>           
+            <li>Harry Potter and the Half-Blood Prince</li>
+            <li>Harry Potter and the Deathly Hallows</li>
+            <div class="scrole">
+                <div class="group">
+                    <div class="img"><img src="https://ew.com/thmb/a3w4u42_RPvy_9uMb5sckDk1hbM=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855652-png-c57764456b554308ae1398474caab3c2.jpg" alt="book 1"></div>
+                    <div class="img"><img src="https://ew.com/thmb/_poYbCVvfYyIA3HVu6aFHroqXu4=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855669-6cfb2099b6e84a4899ce368d6facc242.jpg" alt="book2"></div>                
+                    <div class="img"><img src="https://ew.com/thmb/2xdrNI1KL-YO1HIRuTcff0PoCxg=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855676-8af2e6bfda55400fb7a77a8eedfb7ab8.jpg" alt="book3"></div>
+                    <div class="img"><img src="https://ew.com/thmb/om8LhNAsbPlV7Iyibe8In3RO6Bw=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855683-7de6004b9e934026b555cde9e8e88295.jpg" alt="book4"></div>
+                    <div class="img"><img src="https://ew.com/thmb/-xPVChkJbizAtaIWMJ46zWcvUoE=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855690-401960fe4c454f66bf5d4a39ed5d241e.jpg" alt="book5"></div>
+                    <div class="img"><img src="https://ew.com/thmb/Zvh8QCXUZYBwZCWiETfkjuSjLjA=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855706-848b562ab5024143975103c91527e052.jpg" alt="book6"></div>
+                    <div class="img"><img src="https://ew.com/thmb/eQwFoK70CV3Tu2vgnU9I1AORoDA=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855713-c5b0594eaaa2497aac2e003b7fd2fbd4.jpg" alt="book7"></div>
+                </div>
+                <div aria-hidden="true" class="group">
+                    <div class="img"><img src="https://ew.com/thmb/a3w4u42_RPvy_9uMb5sckDk1hbM=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855652-png-c57764456b554308ae1398474caab3c2.jpg" alt="book 1"></div>
+                    <div class="img"><img src="https://ew.com/thmb/_poYbCVvfYyIA3HVu6aFHroqXu4=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855669-6cfb2099b6e84a4899ce368d6facc242.jpg" alt="book2"></div>               
+                    <div class="img"><img src="https://ew.com/thmb/2xdrNI1KL-YO1HIRuTcff0PoCxg=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855676-8af2e6bfda55400fb7a77a8eedfb7ab8.jpg" alt="book3"></div>
+                    <div class="img"><img src="https://ew.com/thmb/om8LhNAsbPlV7Iyibe8In3RO6Bw=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855683-7de6004b9e934026b555cde9e8e88295.jpg" alt="book4"></div>
+                    <div class="img"><img src="https://ew.com/thmb/-xPVChkJbizAtaIWMJ46zWcvUoE=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855690-401960fe4c454f66bf5d4a39ed5d241e.jpg" alt="book5"></div>
+                    <div class="img"><img src="https://ew.com/thmb/Zvh8QCXUZYBwZCWiETfkjuSjLjA=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855706-848b562ab5024143975103c91527e052.jpg" alt="book6"></div>
+                    <div class="img"><img src="https://ew.com/thmb/eQwFoK70CV3Tu2vgnU9I1AORoDA=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/9781408855713-c5b0594eaaa2497aac2e003b7fd2fbd4.jpg" alt="book7"></div>
+                </div>
+            </div>
+        </ol>
+        <p>and why miss out on the fun</p>
+        <a href="https://www.youtube.com/watch?v=6XIPkMFZf-0">if you want to listen to book 1 click me</a>
+        <p>and if you want to lis ten to the rest of the audiobooks <u><strong>go search it on youtube dont be lazy!</strong></u></p>
+    </div>
+
+</body>
+</html>
